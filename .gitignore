@@ -1,0 +1,7 @@
+# Node
+health-app-backend/node_modules/
+health-app-backend/.env
+
+# Mac/Windows OS files
+.DS_Store
+Thumbs.db
